@@ -38,15 +38,15 @@ whenever the user clicks the button.
 
 ```c++
 void OnButtonClick() {
-button-&gt;SetLabel( "World" );
+button->SetLabel( "World" );
 }
 ```
 
 Connecting the signal:
 
 ```c++
-button-&gt;GetSignal( sfg::Button::OnLeftClick ).Connect(
-std::bind( &amp;OnButtonClick )
+button->GetSignal( sfg::Button::OnLeftClick ).Connect(
+std::bind( &OnButtonClick )
 );
 ```
 
@@ -62,8 +62,8 @@ At first the window:
 
 ```c++
 auto window = sfg::Window::Create();
-window-&gt;SetTitle( "Hello World example" );
-window-&gt;Add( button );
+window->SetTitle( "Hello World example" );
+window->Add( button );
 ```
 
 Add the window to a new desktop:
