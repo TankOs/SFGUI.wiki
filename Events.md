@@ -7,7 +7,7 @@ user clicks on a button, a certain action shall take place.
 For this to work, SFGUI has a well-defined event handling mechanism, which is
 also very easy to understand:
 
-Events are sent to the whole widget hierarchie. Containers give every event to
+Events are sent to the whole widget hierarchy. Containers give every event to
 their children, and leaf widgets get all events.
 
 One exception is containers that are invisible. They will not propagate events
